@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">GUIA_DE_RECICLAJE</string>
+    <string name="emoji_recycle">♻️</string>
+    <string name="welcome_title">¡Bienvenido!</string>
+    <string name="app_subtitle">Guía de Reciclaje Inteligente</string>
+    <string name="hint_username">Usuario</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="button_login">Iniciar Sesión</string>
+    <string name="welcome_message">Hola, %1$s! Estamos contentos de tenerte aquí</string>
+
+    <!-- NUEVOS STRINGS PARA MAIN ACTIVITY -->
+    <string name="welcome_banner">¡Bienvenido!</string>
+    <string name="welcome_subtitle">Estamos contentos de tenerte aquí</string>
+    <string name="quick_actions">Acciones Rápidas</string>
+    <string name="guide_title">Guía</string>
+    <string name="centers_title">Centros</string>
+    <string name="calculator_title">Calculadora</string>
+    <string name="tips_title">Consejos</string>
+    <string name="my_progress">Mi Progreso</string>
+    <string name="items_recycled">Items Reciclados</string>
+    <string name="co2_saved">CO₂ Ahorrado</string>
+</resources>
